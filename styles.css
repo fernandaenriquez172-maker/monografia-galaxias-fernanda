@@ -1,0 +1,189 @@
+
+body {
+    background-color: #0b1026;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+/* ==============================
+   TÍTULO PRINCIPAL
+   ============================== */
+
+h1 {
+    text-align: center;
+    padding: 30px;
+    margin: 0;
+    background-color: #151b3d;
+    font-size: 40px;
+}
+
+
+/* ==============================
+   INTRODUCCIÓN
+   ============================== */
+
+body > p {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   NAVBAR
+   Personalización de Bootstrap
+   ============================== */
+
+.navbar {
+    background-color: #050714 !important;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* ==============================
+   CARRUSEL
+   ============================== */
+
+#carruselGalaxias {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+
+/* ==============================
+   IMÁGENES DEL CARRUSEL
+   ============================== */
+
+#carruselGalaxias img {
+    height: 450px;
+    object-fit: cover;
+}
+
+
+/* ==============================
+   ALERT
+   Personalización de Bootstrap
+   ============================== */
+
+.alert {
+    width: 80%;
+    margin: 30px auto;
+    font-size: 18px;
+    border-radius: 15px;
+}
+
+
+/* ==============================
+   BOTÓN
+   Personalización de Bootstrap
+   ============================== */
+
+.btn-primary {
+    background-color: #6f42c1;
+    border: none;
+}
+
+
+.btn-primary:hover {
+    background-color: #8b5cf6;
+}
+
+
+/* ==============================
+   CARDS
+   Personalización de Bootstrap
+   ============================== */
+
+.card {
+    background-color: #111841;
+    color: white;
+    border: 1px solid #6f42c1;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.card-title {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   MODAL
+   Personalización de Bootstrap
+   ============================== */
+
+.modal-content {
+    background-color: #175a63;
+    color: white;
+}
+
+
+.modal-header {
+    border-bottom: 1px solid #8262be;
+}
+
+
+.modal-footer {
+    border-top: 1px solid #6f42c1;
+}
+
+
+/* ==============================
+   DISPLAY
+   Requisito del laboratorio
+   ============================== */
+
+.navbar-nav {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+/* ==============================
+   POSITION
+   Requisito del laboratorio
+   ============================== */
+
+.card {
+    position: relative;
+}
+
+
+/* ==============================
+   DISEÑO RESPONSIVO
+   ============================== */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    #carruselGalaxias img {
+        height: 300px;
+    }
+
+}
